@@ -18,7 +18,10 @@ Links to each CSV are available at:
 - [Eterna Hard Group 3 CSV](groups/eterna-hard-group3.csv)
 
 ## Validation
-Once you have solutions, you (or your agent) can go directly to the puzzles at the puzzle links and paste in the solutions. 
+Once you have solutions, you (or your agent) can go directly to the puzzles at the puzzle links and paste in the solutions:
+
+<img width="906" height="537" alt="how_to_paste_solutions_into_eterna" src="https://github.com/user-attachments/assets/3de39139-b542-4191-921a-da27a30a0b6a" />
+
 
 To check designs offline first, use [eterna-validator](https://github.com/eternagame/eterna-validator), which scores a design exactly as the game does and has ViennaRNA install instructions:
 
