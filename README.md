@@ -16,12 +16,10 @@ Links to each CSV are available at:
 - [Eterna Hard Group 1 CSV](groups/eterna-hard-group1.csv)
 - [Eterna Hard Group 2 CSV](groups/eterna-hard-group2.csv)
 - [Eterna Hard Group 3 CSV](groups/eterna-hard-group3.csv)
+- [Eterna Hard Group 4 CSV](groups/eterna-hard-group4.csv)
 
 ## Validation
-Once you have solutions, you (or your agent) can go directly to the puzzles at the puzzle links and paste in the solutions:
-
-<img width="906" height="537" alt="how_to_paste_solutions_into_eterna" src="https://github.com/user-attachments/assets/3de39139-b542-4191-921a-da27a30a0b6a" />
-
+Once you have solutions, you (or your agent) can go directly to the puzzles at the puzzle links and paste in the solutions. 
 
 To check designs offline first, use [eterna-validator](https://github.com/eternagame/eterna-validator), which scores a design exactly as the game does and has ViennaRNA install instructions:
 
@@ -39,6 +37,7 @@ Links to each group are available at:
 - [Eterna Hard Group 1 lab page](https://eternagame.org/labs/16022932)
 - [Eterna Hard Group 2 lab page](https://eternagame.org/labs/16529751)
 - [Eterna Hard Group 3 lab page](https://eternagame.org/labs/16571909)
+- [Eterna Hard Group 4 lab page](https://eternagame.org/labs/16650755)
 
 with more to come.
 
