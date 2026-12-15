@@ -62,3 +62,7 @@ These Eterna Hard puzzles are, by definition, hard! If you're testing computatio
 - `locks` - `x` = locked base (see `begin_sequence`), `o` = designable
 - `begin_sequence` - starting sequence
 - `objective` - raw Eterna objective JSON (redundant with above information)
+
+## Help pre-screen the next puzzles
+
+Calling AI teams! Solve [the 351-puzzle list](hard_puzzles_prefinal351_2026-12-13.csv) (new engines + switches), submit in-game by **28 Dec 2026**. Any remaining unsolved puzzles will seed the last Eterna-Hard group. You can validate solutions offline with [eterna-validator](https://github.com/eternagame/eterna-validator).
