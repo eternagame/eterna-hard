@@ -63,8 +63,14 @@ These Eterna Hard puzzles are, by definition, hard! If you're testing computatio
 - `begin_sequence` - starting sequence
 - `objective` - raw Eterna objective JSON (redundant with above information)
 
-## Help pre-screen the next puzzles
+## Help define Eterna's last in silico puzzles
+**Calling AI teams!** We need your help to define puzzles that have solutions verifiable in [eterna-validator](https://github.com/eternagame/eterna-validator) that are not solvable by frontier agents like Codex 6.3 with extra-hard effort. 
 
-Calling AI teams! Solve [the 351-puzzle list](hard_puzzles_prefinal351_2026-12-13_fixed.csv) (new engines + switches), submit in-game by **28 Dec 2026**. Any remaining unsolved puzzles will seed the last Eterna-Hard group. You can validate solutions offline with [eterna-validator](https://github.com/eternagame/eterna-validator).
+It's OK to have locked bases and/or minAU, minGU, and maxGC constraints. 
 
-**Update, 22 Dec 2026:** puzzle [963913](https://eternagame.org/puzzles/963913), "Small and Difficult???", was impossible as first listed: a glitch in an old puzzle maker left base 62 locked to A. That base is now unlocked in the game, and the puzzle has since been solved. The list above is a corrected file (`_fixed.csv`) that replaces the original; the lock at position 62 (counting from 1) of 963913 is the only change.
+If you can find any such puzzles, please post them to [Eterna's puzzle maker](https://eternagame.org/puzzles/create) by **Dec. 28, 2026,** or directly contact Rhiju by e-mail (rhiju [at] stanford.edu).
+
+
+**Updates, 22 Dec 2026:** 
+- All puzzles in [the 351-puzzle list](hard_puzzles_prefinal351_2026-12-13_fixed.csv) (new engines + switches) are now confirmed solvable by Codex 6.3 directed at them, so none of these will seed the last Eterna-Hard group.
+- One of the 351 puzzles, [963913](https://eternagame.org/puzzles/963913), "Small and Difficult???", was impossible with the original locked bases due to an Eterna historical accident. It is now fixed in game as well as in this repository's CSV. Thanks to puzzle creator [brourd](https://eternagame.org/players/24263) for tracking this down.
