@@ -65,6 +65,6 @@ These Eterna Hard puzzles are, by definition, hard! If you're testing computatio
 
 ## Help pre-screen the next puzzles
 
-Calling AI teams! Solve [the 351-puzzle list](hard_puzzles_prefinal351_2026-12-13.csv) (new engines + switches), submit in-game by **28 Dec 2026**. Any remaining unsolved puzzles will seed the last Eterna-Hard group. You can validate solutions offline with [eterna-validator](https://github.com/eternagame/eterna-validator).
+Calling AI teams! Solve [the 351-puzzle list](hard_puzzles_prefinal351_2026-12-13_fixed.csv) (new engines + switches), submit in-game by **28 Dec 2026**. Any remaining unsolved puzzles will seed the last Eterna-Hard group. You can validate solutions offline with [eterna-validator](https://github.com/eternagame/eterna-validator).
 
-**Update, 22 Dec 2026:** puzzle [963913](https://eternagame.org/puzzles/963913), "Small and Difficult???", was impossible as listed: a glitch in an old puzzle maker left base 62 locked to A. That base is now unlocked in the game, and the puzzle has since been solved. The CSV still shows the old lock, so ignore the lock at position 62 (counting from 1) when validating offline.
+**Update, 22 Dec 2026:** puzzle [963913](https://eternagame.org/puzzles/963913), "Small and Difficult???", was impossible as first listed: a glitch in an old puzzle maker left base 62 locked to A. That base is now unlocked in the game, and the puzzle has since been solved. The list above is a corrected file (`_fixed.csv`) that replaces the original; the lock at position 62 (counting from 1) of 963913 is the only change.
